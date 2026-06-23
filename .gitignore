@@ -1,0 +1,18 @@
+# dependencies
+/node_modules
+
+# Next.js output
+/.next
+/out
+
+# environment files and secrets
+.env
+.env.local
+.env.*.local
+
+# logs and tooling
+*.log
+.DS_Store
+Thumbs.db
+.vercel
+*.tsbuildinfo
